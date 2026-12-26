@@ -17,11 +17,11 @@
 - 📷 Love photography and video..<br>
 <hr>
 <!--Skill And More Information--> 
-<div align="center">  
+<!-- <div align="center">  
   <img width="49%" height="195px" src="https://github-readme-stats.vercel.app/api?username=emmaprofemx&show_icons=true&count_private=true&hide_border=true&title_color=00b3ff&icon_color=00b4ff&text_color=c9d1d9&bg_color=0d1117" alt="Bastian Dev github stats" /> 
   <img width="41%" height="195px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=emmaprofemx&layout=compact&hide_border=true&title_color=00b3ff&text_color=00b4ff&bg_color=0d1117" />
 </div> 
-
+-->
 <!--Social Media-->  
 <div align="center"> 
  <a href="[https://www.youtube.com/@bastndev](https://www.youtube.com/channel/UC0ynUu5Wu3HhvOYAqkcBTZw)" target="_blank"><img src="https://img.shields.io/badge/-youtube-d71e18?style=for-the-badge&logo=youtube&logoColor=white" style="border-radius: 30px"></a> 
